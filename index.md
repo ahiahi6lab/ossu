@@ -32,13 +32,13 @@ permalink: /
 
 開発
 
-<img src="/ossu/after6lab_logo_dark.png" alt="after6 Lab" width="180" style="border-radius:8px">
+<img src="/ossu/ahiahi6lab_logo_dark.png" alt="ahiahi6 Lab" width="180" style="border-radius:8px">
 
-after6 Lab は、個人で開発しています。App Store の販売元には、開発者の名前が出ます。
+ahiahi6 Lab（旧 after6 Lab）は、個人で開発しています。App Store の販売元には、開発者の名前が出ます。
 
 
 ---
 
 [推ッス トップ](/ossu/) ・ [ご利用にあたって](/ossu/terms/) ・ [プライバシーポリシー](/ossu/privacy/) ・ [特定商取引法に基づく表記](/ossu/tokushoho/) ・ [サポート](/ossu/support/)
 
-© 2026 after6 Lab
+© 2026 ahiahi6 Lab

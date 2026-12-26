@@ -41,7 +41,7 @@ iPhone の［設定］→ 自分の名前 →［サブスクリプション］�
 フォームからいただいた内容には、個別の返信はしていません。返信が必要な場合は、下のメールアドレスへご連絡ください。
 
 ## お問い合わせ
-[after6lab.support+ossu@gmail.com](mailto:after6lab.support+ossu@gmail.com)
+[ahiahi6lab+ossu@gmail.com](mailto:ahiahi6lab+ossu@gmail.com)
 
 返信までお時間をいただくことがあります。お名前・会員番号などの個人情報は、書かないようにお願いします。
 
@@ -50,4 +50,4 @@ iPhone の［設定］→ 自分の名前 →［サブスクリプション］�
 
 [推ッス トップ](/ossu/) ・ [ご利用にあたって](/ossu/terms/) ・ [プライバシーポリシー](/ossu/privacy/) ・ [特定商取引法に基づく表記](/ossu/tokushoho/) ・ [サポート](/ossu/support/)
 
-© 2026 after6 Lab
+© 2026 ahiahi6 Lab

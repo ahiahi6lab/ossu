@@ -5,9 +5,10 @@ permalink: /terms/
 
 # 推ッスのご利用にあたって（利用規約の補足）
 
-制定日：2026年12月21日
+制定日：2026年12月21日  
+お知らせ：2026年12月27日に、開発者の名前（after6 Lab → ahiahi6 Lab）とお問い合わせ先のメールアドレスを変えました。決まりの内容は変わりません。
 
-この文書は、after6 Lab（以下「開発者」）が提供する iPhone アプリ「推ッス」（以下「本アプリ」）を使うときの決まりです。
+この文書は、ahiahi6 Lab（旧 after6 Lab。以下「開発者」）が提供する iPhone アプリ「推ッス」（以下「本アプリ」）を使うときの決まりです。
 本アプリの利用許諾には、[Apple の標準の使用許諾契約（EULA）](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)が当てはまります。この文書は、それに加えて、本アプリならではの注意を定めるものです。本アプリを使う方（以下「利用者」）は、両方に同意したうえでお使いください。
 
 ## 1. 本アプリの内容
@@ -95,11 +96,11 @@ permalink: /terms/
 
 ## 16. お問い合わせ先
 
-after6 Lab　[after6lab.support+ossu@gmail.com](mailto:after6lab.support+ossu@gmail.com)
+ahiahi6 Lab　[ahiahi6lab+ossu@gmail.com](mailto:ahiahi6lab+ossu@gmail.com)
 
 
 ---
 
 [推ッス トップ](/ossu/) ・ [ご利用にあたって](/ossu/terms/) ・ [プライバシーポリシー](/ossu/privacy/) ・ [特定商取引法に基づく表記](/ossu/tokushoho/) ・ [サポート](/ossu/support/)
 
-© 2026 after6 Lab
+© 2026 ahiahi6 Lab

@@ -7,10 +7,10 @@ permalink: /tokushoho/
 
 | 項目 | 内容 |
 |---|---|
-| 販売業者 | 髙津智彦（屋号：after6 Lab） |
+| 販売業者 | 髙津智彦（屋号：ahiahi6 Lab。旧 after6 Lab） |
 | 所在地 | 請求があった場合に遅滞なく開示いたします。下記のメールアドレスまでご連絡ください。 |
 | 電話番号 | 請求があった場合に遅滞なく開示いたします。下記のメールアドレスまでご連絡ください。 |
-| メールアドレス | [after6lab.support+ossu@gmail.com](mailto:after6lab.support+ossu@gmail.com) |
+| メールアドレス | [ahiahi6lab+ossu@gmail.com](mailto:ahiahi6lab+ossu@gmail.com) |
 | 販売するもの | iPhone アプリ「推ッス」の有料プラン「推ッス Plus」（アプリ内のサブスクリプション） |
 | 販売価格 | 月額プラン 390円（税込）／年額プラン 3,900円（税込）。購入の画面にも表示します。 |
 | 商品代金以外に必要な料金 | アプリのダウンロード・利用に必要な通信料は、お客様のご負担です。 |
@@ -27,4 +27,4 @@ permalink: /tokushoho/
 
 [推ッス トップ](/ossu/) ・ [ご利用にあたって](/ossu/terms/) ・ [プライバシーポリシー](/ossu/privacy/) ・ [特定商取引法に基づく表記](/ossu/tokushoho/) ・ [サポート](/ossu/support/)
 
-© 2026 after6 Lab
+© 2026 ahiahi6 Lab

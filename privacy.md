@@ -5,9 +5,10 @@ permalink: /privacy/
 
 # プライバシーポリシー
 
-制定日：2026年12月21日
+制定日：2026年12月21日  
+お知らせ：2026年12月27日に、開発者の名前（after6 Lab → ahiahi6 Lab）とお問い合わせ先のメールアドレスを変えました。情報の扱いは変わりません。
 
-after6 Lab（以下「開発者」）は、iPhone アプリ「推ッス」（以下「本アプリ」）での利用者の情報の扱いを、次のとおり定めます。
+ahiahi6 Lab（旧 after6 Lab。以下「開発者」）は、iPhone アプリ「推ッス」（以下「本アプリ」）での利用者の情報の扱いを、次のとおり定めます。
 
 ## 1. 基本の考え方
 
@@ -109,11 +110,11 @@ iPhone の iCloud バックアップやパソコンへのバックアップを�
 
 ## 11. お問い合わせ先
 
-after6 Lab　[after6lab.support+ossu@gmail.com](mailto:after6lab.support+ossu@gmail.com)
+ahiahi6 Lab　[ahiahi6lab+ossu@gmail.com](mailto:ahiahi6lab+ossu@gmail.com)
 
 
 ---
 
 [推ッス トップ](/ossu/) ・ [ご利用にあたって](/ossu/terms/) ・ [プライバシーポリシー](/ossu/privacy/) ・ [特定商取引法に基づく表記](/ossu/tokushoho/) ・ [サポート](/ossu/support/)
 
-© 2026 after6 Lab
+© 2026 ahiahi6 Lab
